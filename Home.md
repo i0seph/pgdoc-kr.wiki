@@ -156,7 +156,7 @@ ref/alter_trigger.sgml | 완료
 ref/alter_tsconfig.sgml | 
 ref/alter_tsdictionary.sgml |
 ref/alter_tsparser.sgml | 완료
-ref/alter_tstemplate.sgml |
+ref/alter_tstemplate.sgml | 완료
 ref/alter_type.sgml |
 ref/alter_user.sgml | 완료
 ref/alter_user_mapping.sgml | 
