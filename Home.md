@@ -127,7 +127,7 @@ ref/alter_conversion.sgml |
 ref/alter_database.sgml |
 ref/alter_default_privileges.sgml | 완료
 ref/alter_domain.sgml |
-ref/alter_event_trigger.sgml |
+ref/alter_event_trigger.sgml | 완료
 ref/alter_extension.sgml |
 ref/alter_foreign_data_wrapper.sgml |
 ref/alter_foreign_table.sgml |
@@ -143,7 +143,7 @@ ref/alter_opfamily.sgml |
 ref/alter_policy.sgml |
 ref/alter_publication.sgml |
 ref/alter_role.sgml |
-ref/alter_rule.sgml |
+ref/alter_rule.sgml | 완료
 ref/alter_schema.sgml | 완료
 ref/alter_sequence.sgml |
 ref/alter_server.sgml |
