@@ -1,6 +1,6 @@
 # 진행 상황
 
-## 98 / 369 (27%)
+## 104 / 369 (28%)
 
 ## 상태값 설명
 * (공백): 원문
@@ -137,7 +137,7 @@ ref/alter_index.sgml | 완료
 ref/alter_language.sgml | 완료
 ref/alter_large_object.sgml | 완료
 ref/alter_materialized_view.sgml |
-ref/alter_opclass.sgml |
+ref/alter_opclass.sgml | 완료
 ref/alter_operator.sgml |
 ref/alter_opfamily.sgml |
 ref/alter_policy.sgml |
@@ -147,7 +147,7 @@ ref/alter_rule.sgml | 완료
 ref/alter_schema.sgml | 완료
 ref/alter_sequence.sgml |
 ref/alter_server.sgml |
-ref/alter_statistics.sgml |
+ref/alter_statistics.sgml | 완료
 ref/alter_subscription.sgml |
 ref/alter_system.sgml |
 ref/alter_table.sgml |
