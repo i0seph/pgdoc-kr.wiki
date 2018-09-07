@@ -1,6 +1,6 @@
 # 진행 상황
 
-## 104 / 369 (28%)
+## 110 / 369 (29%)
 
 ## 상태값 설명
 * (공백): 원문
@@ -129,7 +129,7 @@ ref/alter_default_privileges.sgml | 완료
 ref/alter_domain.sgml |
 ref/alter_event_trigger.sgml | 완료
 ref/alter_extension.sgml |
-ref/alter_foreign_data_wrapper.sgml |
+ref/alter_foreign_data_wrapper.sgml | 완료
 ref/alter_foreign_table.sgml |
 ref/alter_function.sgml |
 ref/alter_group.sgml |
@@ -138,10 +138,10 @@ ref/alter_language.sgml | 완료
 ref/alter_large_object.sgml | 완료
 ref/alter_materialized_view.sgml |
 ref/alter_opclass.sgml | 완료
-ref/alter_operator.sgml |
+ref/alter_operator.sgml | 완료
 ref/alter_opfamily.sgml |
 ref/alter_policy.sgml |
-ref/alter_publication.sgml |
+ref/alter_publication.sgml | 완료
 ref/alter_role.sgml |
 ref/alter_rule.sgml | 완료
 ref/alter_schema.sgml | 완료
@@ -149,12 +149,12 @@ ref/alter_sequence.sgml |
 ref/alter_server.sgml |
 ref/alter_statistics.sgml | 완료
 ref/alter_subscription.sgml |
-ref/alter_system.sgml |
+ref/alter_system.sgml | 완료
 ref/alter_table.sgml |
 ref/alter_tablespace.sgml | 검토
 ref/alter_trigger.sgml | 완료
-ref/alter_tsconfig.sgml | 
-ref/alter_tsdictionary.sgml |
+ref/alter_tsconfig.sgml | 완료
+ref/alter_tsdictionary.sgml | 완료
 ref/alter_tsparser.sgml | 완료
 ref/alter_tstemplate.sgml | 완료
 ref/alter_type.sgml |
