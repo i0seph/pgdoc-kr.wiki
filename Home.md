@@ -1,6 +1,6 @@
 # 진행 상황
 
-## 120 / 369 (33%)
+## 126 / 369 (34%)
 
 ## 상태값 설명
 * (공백): 원문
@@ -128,7 +128,7 @@ ref/alter_database.sgml | 완료
 ref/alter_default_privileges.sgml | 완료
 ref/alter_domain.sgml | 완료
 ref/alter_event_trigger.sgml | 완료
-ref/alter_extension.sgml |
+ref/alter_extension.sgml | 완료
 ref/alter_foreign_data_wrapper.sgml | 완료
 ref/alter_foreign_table.sgml |
 ref/alter_function.sgml |
@@ -139,16 +139,16 @@ ref/alter_large_object.sgml | 완료
 ref/alter_materialized_view.sgml | 완료
 ref/alter_opclass.sgml | 완료
 ref/alter_operator.sgml | 완료
-ref/alter_opfamily.sgml |
+ref/alter_opfamily.sgml | 완료
 ref/alter_policy.sgml | 완료
 ref/alter_publication.sgml | 완료
-ref/alter_role.sgml |
+ref/alter_role.sgml | 완료
 ref/alter_rule.sgml | 완료
 ref/alter_schema.sgml | 완료
-ref/alter_sequence.sgml |
+ref/alter_sequence.sgml | 완료
 ref/alter_server.sgml | 완료
 ref/alter_statistics.sgml | 완료
-ref/alter_subscription.sgml |
+ref/alter_subscription.sgml | 완료
 ref/alter_system.sgml | 완료
 ref/alter_table.sgml |
 ref/alter_tablespace.sgml | 검토
@@ -157,7 +157,7 @@ ref/alter_tsconfig.sgml | 완료
 ref/alter_tsdictionary.sgml | 완료
 ref/alter_tsparser.sgml | 완료
 ref/alter_tstemplate.sgml | 완료
-ref/alter_type.sgml |
+ref/alter_type.sgml | 완료
 ref/alter_user.sgml | 완료
 ref/alter_user_mapping.sgml | 완료
 ref/alter_view.sgml | 완료
