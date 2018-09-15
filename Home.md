@@ -1,6 +1,6 @@
 # 진행 상황
 
-## 126 / 369 (34%)
+## 129 / 369 (35%)
 
 ## 상태값 설명
 * (공백): 원문
@@ -130,8 +130,8 @@ ref/alter_domain.sgml | 완료
 ref/alter_event_trigger.sgml | 완료
 ref/alter_extension.sgml | 완료
 ref/alter_foreign_data_wrapper.sgml | 완료
-ref/alter_foreign_table.sgml |
-ref/alter_function.sgml |
+ref/alter_foreign_table.sgml | 완료
+ref/alter_function.sgml | 완료
 ref/alter_group.sgml | 완료
 ref/alter_index.sgml | 완료
 ref/alter_language.sgml | 완료
@@ -150,7 +150,7 @@ ref/alter_server.sgml | 완료
 ref/alter_statistics.sgml | 완료
 ref/alter_subscription.sgml | 완료
 ref/alter_system.sgml | 완료
-ref/alter_table.sgml |
+ref/alter_table.sgml | 완료
 ref/alter_tablespace.sgml | 검토
 ref/alter_trigger.sgml | 완료
 ref/alter_tsconfig.sgml | 완료
